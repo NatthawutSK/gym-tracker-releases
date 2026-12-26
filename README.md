@@ -6,11 +6,11 @@
 
 ใช้ได้เฉพาะมือถือ Android 7.0 ขึ้นไป (ไม่มีบน iPhone)
 
-[![ดาวน์โหลดแอป](https://img.shields.io/github/v/release/NatthawutSK/gym-tracker-releases?label=ดาวน์โหลดแอป&style=for-the-badge&logo=android&logoColor=white&color=3DDC84)](https://github.com/NatthawutSK/gym-tracker-releases/releases/latest)
+[![ดาวน์โหลดแอป](https://img.shields.io/github/v/release/NatthawutSK/gym-tracker-releases?label=Download&style=for-the-badge&logo=android&logoColor=white&color=3DDC84)](https://github.com/NatthawutSK/gym-tracker-releases/releases/latest)
 
-<a href="media/gym-tracker-promo.mp4"><img src="media/preview.gif" width="270" alt="คลิปแนะนำ Gym Tracker: บันทึกเซ็ต จับเวลาพัก ดูท่าที่เหลือในสัปดาห์ และกราฟน้ำหนัก"></a>
+<a href="https://github.com/NatthawutSK/gym-tracker-releases/raw/main/media/gym-tracker-promo.mp4"><img src="media/preview.gif" width="270" alt="คลิปแนะนำ Gym Tracker: บันทึกเซ็ต จับเวลาพัก ดูท่าที่เหลือในสัปดาห์ และกราฟน้ำหนัก"></a>
 
-[▶ ดูคลิปแบบมีเสียง (24 วินาที)](media/gym-tracker-promo.mp4)
+[▶ โหลดคลิปแบบมีเสียง (24 วินาที, 8 MB)](https://github.com/NatthawutSK/gym-tracker-releases/raw/main/media/gym-tracker-promo.mp4)
 
 </div>
 
